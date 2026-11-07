@@ -1,4 +1,4 @@
-# debug_log.md
+# Week 8 Debug Log
 # Author: Minh Nguyen
 
 This walkthrough describes the two observed errors and the verification runs.
